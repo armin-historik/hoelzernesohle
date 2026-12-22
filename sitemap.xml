@@ -1,32 +1,283 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://hoelzernesohle.de/</loc></url>
-  <url><loc>https://hoelzernesohle.de/gestern.html</loc></url>
-  <url><loc>https://hoelzernesohle.de/heute.html</loc></url>
-  <url><loc>https://hoelzernesohle.de/morgen.html</loc></url>
-  <url><loc>https://hoelzernesohle.de/themen.html</loc></url>
-  <url><loc>https://hoelzernesohle.de/material.html</loc></url>
-  <url><loc>https://hoelzernesohle.de/booklet.html</loc></url>
-  <url><loc>https://hoelzernesohle.de/projekt.html</loc></url>
-  <url><loc>https://hoelzernesohle.de/rechtliches.html</loc></url>
-  <url><loc>https://hoelzernesohle.de/nl/booklet.html</loc></url>
-  <url><loc>https://hoelzernesohle.de/nl/gestern.html</loc></url>
-  <url><loc>https://hoelzernesohle.de/nl/heute.html</loc></url>
-  <url><loc>https://hoelzernesohle.de/nl/</loc></url>
-  <url><loc>https://hoelzernesohle.de/nl/material.html</loc></url>
-  <url><loc>https://hoelzernesohle.de/nl/morgen.html</loc></url>
-  <url><loc>https://hoelzernesohle.de/nl/projekt.html</loc></url>
-  <url><loc>https://hoelzernesohle.de/nl/quellen.html</loc></url>
-  <url><loc>https://hoelzernesohle.de/nl/rechtliches.html</loc></url>
-  <url><loc>https://hoelzernesohle.de/nl/themen.html</loc></url>
-  <url><loc>https://hoelzernesohle.de/fr/</loc></url>
-  <url><loc>https://hoelzernesohle.de/fr/booklet.html</loc></url>
-  <url><loc>https://hoelzernesohle.de/fr/projekt.html</loc></url>
-  <url><loc>https://hoelzernesohle.de/fr/rechtliches.html</loc></url>
-  <url><loc>https://hoelzernesohle.de/fr/quellen.html</loc></url>
-  <url><loc>https://hoelzernesohle.de/fr/heute.html</loc></url>
-  <url><loc>https://hoelzernesohle.de/fr/themen.html</loc></url>
-  <url><loc>https://hoelzernesohle.de/fr/material.html</loc></url>
-  <url><loc>https://hoelzernesohle.de/fr/morgen.html</loc></url>
-  <url><loc>https://hoelzernesohle.de/fr/gestern.html</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://hoelzernesohle.de/booklet.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hoelzernesohle.de/booklet.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoelzernesohle.de/en/booklet.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hoelzernesohle.de/nl/booklet.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hoelzernesohle.de/fr/booklet.html"/>
+  </url>
+  <url>
+    <loc>https://hoelzernesohle.de/en/booklet.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hoelzernesohle.de/booklet.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoelzernesohle.de/en/booklet.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hoelzernesohle.de/nl/booklet.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hoelzernesohle.de/fr/booklet.html"/>
+  </url>
+  <url>
+    <loc>https://hoelzernesohle.de/nl/booklet.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hoelzernesohle.de/booklet.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoelzernesohle.de/en/booklet.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hoelzernesohle.de/nl/booklet.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hoelzernesohle.de/fr/booklet.html"/>
+  </url>
+  <url>
+    <loc>https://hoelzernesohle.de/fr/booklet.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hoelzernesohle.de/booklet.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoelzernesohle.de/en/booklet.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hoelzernesohle.de/nl/booklet.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hoelzernesohle.de/fr/booklet.html"/>
+  </url>
+  <url>
+    <loc>https://hoelzernesohle.de/gestern.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hoelzernesohle.de/gestern.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoelzernesohle.de/en/gestern.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hoelzernesohle.de/nl/gestern.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hoelzernesohle.de/fr/gestern.html"/>
+  </url>
+  <url>
+    <loc>https://hoelzernesohle.de/en/gestern.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hoelzernesohle.de/gestern.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoelzernesohle.de/en/gestern.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hoelzernesohle.de/nl/gestern.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hoelzernesohle.de/fr/gestern.html"/>
+  </url>
+  <url>
+    <loc>https://hoelzernesohle.de/nl/gestern.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hoelzernesohle.de/gestern.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoelzernesohle.de/en/gestern.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hoelzernesohle.de/nl/gestern.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hoelzernesohle.de/fr/gestern.html"/>
+  </url>
+  <url>
+    <loc>https://hoelzernesohle.de/fr/gestern.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hoelzernesohle.de/gestern.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoelzernesohle.de/en/gestern.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hoelzernesohle.de/nl/gestern.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hoelzernesohle.de/fr/gestern.html"/>
+  </url>
+  <url>
+    <loc>https://hoelzernesohle.de/heute.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hoelzernesohle.de/heute.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoelzernesohle.de/en/heute.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hoelzernesohle.de/nl/heute.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hoelzernesohle.de/fr/heute.html"/>
+  </url>
+  <url>
+    <loc>https://hoelzernesohle.de/en/heute.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hoelzernesohle.de/heute.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoelzernesohle.de/en/heute.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hoelzernesohle.de/nl/heute.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hoelzernesohle.de/fr/heute.html"/>
+  </url>
+  <url>
+    <loc>https://hoelzernesohle.de/nl/heute.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hoelzernesohle.de/heute.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoelzernesohle.de/en/heute.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hoelzernesohle.de/nl/heute.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hoelzernesohle.de/fr/heute.html"/>
+  </url>
+  <url>
+    <loc>https://hoelzernesohle.de/fr/heute.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hoelzernesohle.de/heute.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoelzernesohle.de/en/heute.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hoelzernesohle.de/nl/heute.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hoelzernesohle.de/fr/heute.html"/>
+  </url>
+  <url>
+    <loc>https://hoelzernesohle.de/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hoelzernesohle.de/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoelzernesohle.de/en/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hoelzernesohle.de/nl/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hoelzernesohle.de/fr/"/>
+  </url>
+  <url>
+    <loc>https://hoelzernesohle.de/en/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hoelzernesohle.de/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoelzernesohle.de/en/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hoelzernesohle.de/nl/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hoelzernesohle.de/fr/"/>
+  </url>
+  <url>
+    <loc>https://hoelzernesohle.de/nl/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hoelzernesohle.de/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoelzernesohle.de/en/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hoelzernesohle.de/nl/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hoelzernesohle.de/fr/"/>
+  </url>
+  <url>
+    <loc>https://hoelzernesohle.de/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hoelzernesohle.de/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoelzernesohle.de/en/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hoelzernesohle.de/nl/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hoelzernesohle.de/fr/"/>
+  </url>
+  <url>
+    <loc>https://hoelzernesohle.de/material.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hoelzernesohle.de/material.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoelzernesohle.de/en/material.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hoelzernesohle.de/nl/material.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hoelzernesohle.de/fr/material.html"/>
+  </url>
+  <url>
+    <loc>https://hoelzernesohle.de/en/material.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hoelzernesohle.de/material.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoelzernesohle.de/en/material.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hoelzernesohle.de/nl/material.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hoelzernesohle.de/fr/material.html"/>
+  </url>
+  <url>
+    <loc>https://hoelzernesohle.de/nl/material.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hoelzernesohle.de/material.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoelzernesohle.de/en/material.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hoelzernesohle.de/nl/material.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hoelzernesohle.de/fr/material.html"/>
+  </url>
+  <url>
+    <loc>https://hoelzernesohle.de/fr/material.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hoelzernesohle.de/material.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoelzernesohle.de/en/material.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hoelzernesohle.de/nl/material.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hoelzernesohle.de/fr/material.html"/>
+  </url>
+  <url>
+    <loc>https://hoelzernesohle.de/morgen.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hoelzernesohle.de/morgen.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoelzernesohle.de/en/morgen.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hoelzernesohle.de/nl/morgen.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hoelzernesohle.de/fr/morgen.html"/>
+  </url>
+  <url>
+    <loc>https://hoelzernesohle.de/en/morgen.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hoelzernesohle.de/morgen.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoelzernesohle.de/en/morgen.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hoelzernesohle.de/nl/morgen.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hoelzernesohle.de/fr/morgen.html"/>
+  </url>
+  <url>
+    <loc>https://hoelzernesohle.de/nl/morgen.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hoelzernesohle.de/morgen.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoelzernesohle.de/en/morgen.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hoelzernesohle.de/nl/morgen.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hoelzernesohle.de/fr/morgen.html"/>
+  </url>
+  <url>
+    <loc>https://hoelzernesohle.de/fr/morgen.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hoelzernesohle.de/morgen.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoelzernesohle.de/en/morgen.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hoelzernesohle.de/nl/morgen.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hoelzernesohle.de/fr/morgen.html"/>
+  </url>
+  <url>
+    <loc>https://hoelzernesohle.de/projekt.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hoelzernesohle.de/projekt.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoelzernesohle.de/en/projekt.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hoelzernesohle.de/nl/projekt.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hoelzernesohle.de/fr/projekt.html"/>
+  </url>
+  <url>
+    <loc>https://hoelzernesohle.de/en/projekt.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hoelzernesohle.de/projekt.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoelzernesohle.de/en/projekt.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hoelzernesohle.de/nl/projekt.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hoelzernesohle.de/fr/projekt.html"/>
+  </url>
+  <url>
+    <loc>https://hoelzernesohle.de/nl/projekt.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hoelzernesohle.de/projekt.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoelzernesohle.de/en/projekt.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hoelzernesohle.de/nl/projekt.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hoelzernesohle.de/fr/projekt.html"/>
+  </url>
+  <url>
+    <loc>https://hoelzernesohle.de/fr/projekt.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hoelzernesohle.de/projekt.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoelzernesohle.de/en/projekt.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hoelzernesohle.de/nl/projekt.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hoelzernesohle.de/fr/projekt.html"/>
+  </url>
+  <url>
+    <loc>https://hoelzernesohle.de/quellen.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hoelzernesohle.de/quellen.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoelzernesohle.de/en/quellen.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hoelzernesohle.de/nl/quellen.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hoelzernesohle.de/fr/quellen.html"/>
+  </url>
+  <url>
+    <loc>https://hoelzernesohle.de/en/quellen.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hoelzernesohle.de/quellen.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoelzernesohle.de/en/quellen.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hoelzernesohle.de/nl/quellen.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hoelzernesohle.de/fr/quellen.html"/>
+  </url>
+  <url>
+    <loc>https://hoelzernesohle.de/nl/quellen.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hoelzernesohle.de/quellen.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoelzernesohle.de/en/quellen.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hoelzernesohle.de/nl/quellen.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hoelzernesohle.de/fr/quellen.html"/>
+  </url>
+  <url>
+    <loc>https://hoelzernesohle.de/fr/quellen.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hoelzernesohle.de/quellen.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoelzernesohle.de/en/quellen.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hoelzernesohle.de/nl/quellen.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hoelzernesohle.de/fr/quellen.html"/>
+  </url>
+  <url>
+    <loc>https://hoelzernesohle.de/rechtliches.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hoelzernesohle.de/rechtliches.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoelzernesohle.de/en/rechtliches.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hoelzernesohle.de/nl/rechtliches.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hoelzernesohle.de/fr/rechtliches.html"/>
+  </url>
+  <url>
+    <loc>https://hoelzernesohle.de/en/rechtliches.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hoelzernesohle.de/rechtliches.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoelzernesohle.de/en/rechtliches.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hoelzernesohle.de/nl/rechtliches.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hoelzernesohle.de/fr/rechtliches.html"/>
+  </url>
+  <url>
+    <loc>https://hoelzernesohle.de/nl/rechtliches.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hoelzernesohle.de/rechtliches.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoelzernesohle.de/en/rechtliches.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hoelzernesohle.de/nl/rechtliches.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hoelzernesohle.de/fr/rechtliches.html"/>
+  </url>
+  <url>
+    <loc>https://hoelzernesohle.de/fr/rechtliches.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hoelzernesohle.de/rechtliches.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoelzernesohle.de/en/rechtliches.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hoelzernesohle.de/nl/rechtliches.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hoelzernesohle.de/fr/rechtliches.html"/>
+  </url>
+  <url>
+    <loc>https://hoelzernesohle.de/themen.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hoelzernesohle.de/themen.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoelzernesohle.de/en/themen.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hoelzernesohle.de/nl/themen.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hoelzernesohle.de/fr/themen.html"/>
+  </url>
+  <url>
+    <loc>https://hoelzernesohle.de/en/themen.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hoelzernesohle.de/themen.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoelzernesohle.de/en/themen.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hoelzernesohle.de/nl/themen.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hoelzernesohle.de/fr/themen.html"/>
+  </url>
+  <url>
+    <loc>https://hoelzernesohle.de/nl/themen.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hoelzernesohle.de/themen.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoelzernesohle.de/en/themen.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hoelzernesohle.de/nl/themen.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hoelzernesohle.de/fr/themen.html"/>
+  </url>
+  <url>
+    <loc>https://hoelzernesohle.de/fr/themen.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hoelzernesohle.de/themen.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hoelzernesohle.de/en/themen.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hoelzernesohle.de/nl/themen.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hoelzernesohle.de/fr/themen.html"/>
+  </url>
 </urlset>
